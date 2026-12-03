@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coded Mountain Range Scene</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #dfeaf1;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    main {
+      width: min(92vw, 800px);
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      color: #2c3e50;
+    }
+
+    svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border: 3px solid #2c3e50;
+      border-radius: 8px;
+      box-shadow: 0 6px 18px rgba(44, 62, 80, 0.18);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Coded Mountain Range Scene</h1>
+    <svg viewBox="0 0 800 600" role="img" aria-labelledby="scene-title scene-description">
+      <title id="scene-title">A neighborhood scene with houses, trees, mountains, and a road</title>
+      <desc id="scene-description">Three houses stand beside a road in front of distant and closer mountain ranges.</desc>
+
+      <rect width="800" height="600" fill="skyblue"/>
+
+      <g transform="translate(400 300) scale(1 -1)">
+        <rect x="-400" y="-300" width="800" height="200" fill="green"/>
+        <circle cx="250" cy="200" r="50" fill="yellow"/>
+
+        <polygon points="-400,-100 -300,100 -200,20 -80,200 40,30 150,150 280,10 400,120 400,-100" fill="slategray"/>
+        <polygon points="-400,-100 -300,40 -180,150 -60,-10 80,110 200,-20 320,80 400,20 400,-100" fill="darkslategray"/>
+
+        <rect x="-400" y="-300" width="800" height="200" fill="forestgreen"/>
+        <polygon points="-400,-190 400,-190 400,-270 -400,-270" fill="gray"/>
+        <g stroke="yellow" stroke-width="4">
+          <path d="M-380 -230h40 M-300 -230h40 M-220 -230h40 M-140 -230h40 M-60 -230h40 M20 -230h40 M100 -230h40 M180 -230h40 M260 -230h40 M340 -230h40" fill="none"/>
+        </g>
+
+        <g>
+          <rect x="-290" y="-180" width="100" height="80" fill="burlywood"/>
+          <polygon points="-300,-100 -180,-100 -240,3.923" fill="firebrick"/>
+          <rect x="-255" y="-180" width="25" height="45" fill="saddlebrown"/>
+          <rect x="-275" y="-125" width="20" height="20" fill="lightblue"/>
+          <rect x="-225" y="-125" width="20" height="20" fill="lightblue"/>
+
+          <rect x="180" y="-180" width="100" height="80" fill="lightyellow"/>
+          <polygon points="165,-100 295,-100 230,12.583" fill="darkred"/>
+          <rect x="220" y="-180" width="25" height="45" fill="saddlebrown"/>
+          <rect x="195" y="-127" width="22" height="22" fill="lightblue"/>
+          <rect x="250" y="-127" width="22" height="22" fill="lightblue"/>
+
+          <rect x="-50" y="-180" width="100" height="80" fill="lightgray"/>
+          <polygon points="-60,-100 60,-100 0,3.923" fill="dimgray"/>
+          <rect x="-15" y="-180" width="25" height="45" fill="saddlebrown"/>
+          <rect x="-40" y="-125" width="20" height="20" fill="lightblue"/>
+          <rect x="15" y="-125" width="20" height="20" fill="lightblue"/>
+        </g>
+
+        <g fill="saddlebrown">
+          <rect x="-360" y="-165" width="20" height="65"/>
+          <rect x="-130" y="-165" width="20" height="65"/>
+          <rect x="105" y="-165" width="20" height="65"/>
+          <rect x="345" y="-165" width="20" height="65"/>
+        </g>
+        <g fill="darkgreen">
+          <polygon points="-385,-100 -315,-100 -350,-39.378"/>
+          <polygon points="-155,-100 -85,-100 -120,-39.378"/>
+          <polygon points="80,-100 150,-100 115,-39.378"/>
+          <polygon points="320,-100 390,-100 355,-39.378"/>
+        </g>
+
+        <polygon points="-108,158 -51,158 -79.5,207.363" fill="white"/>
+
+        <g fill="white">
+          <circle cx="-340" cy="274" r="14"/>
+          <circle cx="-326" cy="276.8" r="16.8"/>
+          <circle cx="-312" cy="288" r="14"/>
+          <circle cx="-30" cy="313" r="13"/>
+          <circle cx="-17" cy="321.6" r="15.6"/>
+          <circle cx="-4" cy="326" r="13"/>
+          <circle cx="90" cy="252" r="12"/>
+          <circle cx="102" cy="258.4" r="14.4"/>
+          <circle cx="114" cy="264" r="12"/>
+        </g>
+
+        <g fill="darkgreen">
+          <circle cx="-62" cy="-273" r="12"/>
+          <circle cx="-50" cy="-268" r="17"/>
+          <circle cx="-36" cy="-274" r="11"/>
+          <circle cx="123" cy="-273" r="12"/>
+          <circle cx="135" cy="-268" r="17"/>
+          <circle cx="149" cy="-274" r="11"/>
+        </g>
+        <g>
+          <g fill="pink"><circle cx="-300" cy="-285" r="3"/><circle cx="-305" cy="-285" r="3"/><circle cx="-295" cy="-285" r="3"/><circle cx="-300" cy="-280" r="3"/><circle cx="-300" cy="-290" r="3"/></g>
+          <g fill="purple"><circle cx="-220" cy="-285" r="3"/><circle cx="-225" cy="-285" r="3"/><circle cx="-215" cy="-285" r="3"/><circle cx="-220" cy="-280" r="3"/><circle cx="-220" cy="-290" r="3"/></g>
+          <g fill="red"><circle cx="0" cy="-285" r="3"/><circle cx="-5" cy="-285" r="3"/><circle cx="5" cy="-285" r="3"/><circle cx="0" cy="-280" r="3"/><circle cx="0" cy="-290" r="3"/></g>
+          <g fill="pink"><circle cx="220" cy="-285" r="3"/><circle cx="215" cy="-285" r="3"/><circle cx="225" cy="-285" r="3"/><circle cx="220" cy="-280" r="3"/><circle cx="220" cy="-290" r="3"/></g>
+          <g fill="purple"><circle cx="300" cy="-285" r="3"/><circle cx="295" cy="-285" r="3"/><circle cx="305" cy="-285" r="3"/><circle cx="300" cy="-280" r="3"/><circle cx="300" cy="-290" r="3"/></g>
+          <g fill="orange">
+            <circle cx="-300" cy="-282" r="3"/><circle cx="-220" cy="-282" r="3"/>
+            <circle cx="0" cy="-282" r="3"/><circle cx="220" cy="-282" r="3"/>
+            <circle cx="300" cy="-282" r="3"/>
+          </g>
+        </g>
+      </g>
+    </svg>
+  </main>
+</body>
+</html>
